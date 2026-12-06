@@ -39,4 +39,4 @@ Completed – Beginner Python Project.
 
 ## Author
 
-Your Name
+Komal Verma
